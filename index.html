@@ -4,11 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Physical and Mental Wellbeing Talks — The Vital Room</title>
-    <link rel="stylesheet" href="styles.css?v=20261124o">
-    <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css?v=20261201bh">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
     <!-- Site Header -->
@@ -17,16 +16,13 @@
             <a href="index.html" class="site-header-logo">
                 <img src="assets/logo.png" alt="The Vital Room">
             </a>
-            <button class="site-header-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
-                <span class="site-header-toggle-bar"></span>
-                <span class="site-header-toggle-bar"></span>
-                <span class="site-header-toggle-bar"></span>
-            </button>
-            <nav id="site-nav" class="site-header-nav" aria-label="Main">
-                <a href="#about" class="site-header-link">About</a>
-                <a href="#contact" class="site-header-link">Contact</a>
-                <a href="#contact" class="site-header-cta">Book a quick chat</a>
-            </nav>
+            <div class="site-header-rating" role="img" aria-label="4.8 out of 5 Stars, rated across all talks in 2026">
+                <svg class="site-header-rating-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <div class="site-header-rating-copy">
+                    <p class="site-header-rating-score">4.8 out of 5 Stars</p>
+                    <p class="site-header-rating-meta">— rated across all talks in 2026</p>
+                </div>
+            </div>
         </div>
     </header>
 
@@ -37,22 +33,18 @@
                 <div class="speaking-block-content">
                     <h1 class="speaking-page-title">
                         <span class="hero-title-line">Physical and Mental</span>
-                        <span class="hero-title-line">Wellbeing Talks from a</span>
+                        <span class="hero-title-line hero-title-line--nowrap"><span class="text-highlight text-highlight--mint">Wellbeing Talks</span> from a</span>
                         <span class="hero-title-line">Preventative Health</span>
-                        <span class="hero-title-line">Doctor and Poet</span>
+                        <span class="hero-title-line"><span class="text-highlight text-highlight--salmon">Doctor</span> and Poet</span>
                     </h1>
                     <div class="speaking-page-lead hero-lead-block">
-                        <p class="hero-lead-intro">60-minute live wellbeing talks that your employees will be talking about at dinner.</p>
-                        <p class="hero-lead-intro hero-lead-intro--spaced">An active Teams chat and lots of 👍 reactions to be expected!</p>
+                        <p class="hero-lead-intro">60 minute live virtual talks your employees will talk about at dinner.</p>
+                        <p class="hero-lead-intro hero-lead-intro--spaced">Bringing engagement and health knowledge to a global audience and high stress environments.</p>
                     </div>
                     <div class="hero-cta-block">
-                        <a href="#contact" class="speaking-enquiry-btn">Book a quick chat</a>
+                        <button type="button" class="speaking-enquiry-btn" data-open-availability>Check availability</button>
                         <ul class="hero-social-proof">
                             <li class="hero-social-proof-rating">
-                                <div class="hero-rating-row hero-rating-row--subtle">
-                                    <svg class="rating-star rating-star--single" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-                                    <p class="hero-rating-heading">Rated <strong>4.8/5</strong> across all talks in 2026</p>
-                                </div>
                                 <p class="hero-rating-detail">Over 1000 people have experienced Dr Sandhu live</p>
                             </li>
                         </ul>
@@ -235,7 +227,13 @@
             <article class="value-point value-point--text-left">
                 <div class="value-point-copy">
                     <h2 class="value-point-title"><span class="text-highlight text-highlight--mint">Professional Speaker</span></h2>
-                    <p class="value-point-note">A <span class="paint-underline paint-underline--red">virtual</span> session but Dr Sandhu brings his on-stage experience from TEDx, No.10 Downing Street, National Conferences and International Virtual Sessions.</p>
+                    <p class="value-point-note">Dr Sandhu uses the following on-stage experience to deliver an amazing <span class="paint-underline paint-underline--red">virtual</span> session:</p>
+                    <ul class="value-point-list">
+                        <li>TEDx</li>
+                        <li>No.10 Downing Street</li>
+                        <li>National Medical Conferences</li>
+                        <li>Competition-winning Poetry Events</li>
+                    </ul>
                 </div>
                 <div class="value-point-media">
                     <div class="value-point-photo-frame value-point-photo-frame--speaker">
@@ -248,7 +246,7 @@
             <article class="value-point value-point--text-right">
                 <div class="value-point-copy">
                     <h2 class="value-point-title"><span class="text-highlight text-highlight--salmon">Interaction Built In</span></h2>
-                    <p class="value-point-note">Attendees left nearly 4x more confident about spotting warning signs and taking practical steps to protect their health. (data from 44 respondents) Oh and I answered 40 questions in this session!</p>
+                    <p class="value-point-note">Attendees left nearly 4x more confident about spotting warning signs and taking practical steps to protect their health (data from 44 respondents). Oh and he answered 40 questions in this session!</p>
                 </div>
                 <div class="value-point-media">
                     <div class="value-point-screens" aria-label="Session interaction examples">
@@ -261,7 +259,15 @@
             <article class="value-point value-point--text-left">
                 <div class="value-point-copy">
                     <h2 class="value-point-title"><span class="text-highlight text-highlight--cyan">Credible Information</span></h2>
-                    <p class="value-point-note">A qualified voice in a sea of misinformation. Doctor for 10 years, NHS and Private GP and Personal Trainer.</p>
+                    <p class="value-point-note">In a sea of misinformation, a qualified voice:</p>
+                    <ul class="value-point-list">
+                        <li>Doctor for 10 years</li>
+                        <li>NHS and Private GP</li>
+                        <li>Experience in Preventative Health (Neko Health)</li>
+                        <li>Lifestyle Medicine International Diploma</li>
+                        <li>Personal Trainer, Nutrition Coach and trained in Sleep Therapy</li>
+                        <li>SCOPE Obesity Internationally Certified</li>
+                    </ul>
                 </div>
                 <div class="value-point-media">
                     <div class="value-point-photo-frame">
@@ -272,65 +278,52 @@
         </div>
     </section>
 
-    <section class="booking-process" id="booking" aria-label="Easy booking process">
+    <section class="booking-process" id="booking" aria-label="Talk topics">
         <div class="container">
-            <h2 class="booking-process-title">Easy Booking Process</h2>
+            <h2 class="booking-process-title">
+                <span class="booking-process-title-line">Click on a Session for Detailed Information</span>
+            </h2>
 
-            <ol class="booking-steps">
-                <li class="booking-step">
-                    <div class="booking-step-header">
-                        <span class="booking-step-number" aria-hidden="true">1</span>
-                        <h3 class="booking-step-title">Choose Your Topic</h3>
-                    </div>
-                    <div class="topic-carousel" data-topic-carousel>
-                        <button type="button" class="topic-carousel-btn topic-carousel-btn--prev" aria-label="Previous topic">
-                            <span aria-hidden="true">‹</span>
+            <div class="topic-carousel" data-topic-carousel>
+                <button type="button" class="topic-carousel-btn topic-carousel-btn--prev" aria-label="Previous topics">
+                    <span aria-hidden="true">‹</span>
+                </button>
+                <div class="topic-carousel-viewport">
+                    <div class="topic-carousel-track">
+                        <button type="button" class="topic-card is-selected" aria-pressed="true">
+                            <img src="assets/booking/heart.jpg?v=2" alt="" class="topic-card-image">
+                            <span class="topic-card-title">How to Look After Your Heart: Preventing Cardiovascular Disease</span>
                         </button>
-                        <div class="topic-carousel-viewport">
-                            <div class="topic-carousel-track">
-                                <article class="topic-slide is-active">
-                                    <h4 class="topic-slide-title">Cancer Prevention in Women</h4>
-                                    <img src="assets/booking/cancer-women.jpg" alt="" class="topic-slide-image">
-                                </article>
-                                <article class="topic-slide">
-                                    <h4 class="topic-slide-title">Cancer Prevention in Men</h4>
-                                    <img src="assets/booking/cancer-men.jpg" alt="" class="topic-slide-image">
-                                </article>
-                                <article class="topic-slide">
-                                    <h4 class="topic-slide-title">Stress and Burnout</h4>
-                                    <img src="assets/booking/stress-burnout.jpg" alt="" class="topic-slide-image">
-                                </article>
-                                <article class="topic-slide">
-                                    <h4 class="topic-slide-title">Mental Health Awareness</h4>
-                                    <img src="assets/booking/mental-health.jpg" alt="" class="topic-slide-image">
-                                </article>
-                                <article class="topic-slide">
-                                    <h4 class="topic-slide-title">Reduce Your Risk of Dementia</h4>
-                                    <img src="assets/booking/dementia.jpg" alt="" class="topic-slide-image">
-                                </article>
-                            </div>
-                        </div>
-                        <button type="button" class="topic-carousel-btn topic-carousel-btn--next" aria-label="Next topic">
-                            <span aria-hidden="true">›</span>
+                        <button type="button" class="topic-card" aria-pressed="false">
+                            <img src="assets/booking/cancer-women.jpg?v=2" alt="" class="topic-card-image">
+                            <span class="topic-card-title">Spot the Signs and Reduce Cancer Risk in Women</span>
                         </button>
-                        <div class="topic-carousel-dots" role="tablist" aria-label="Topic slides"></div>
+                        <button type="button" class="topic-card" aria-pressed="false">
+                            <img src="assets/booking/burnout.jpg?v=2" alt="" class="topic-card-image">
+                            <span class="topic-card-title">Burnout Prevention from an Emergency Doctor</span>
+                        </button>
+                        <button type="button" class="topic-card" aria-pressed="false">
+                            <img src="assets/booking/brain.jpg?v=2" alt="" class="topic-card-image">
+                            <span class="topic-card-title">Making Brain Health a Priority Today and Beyond</span>
+                        </button>
+                        <button type="button" class="topic-card" aria-pressed="false">
+                            <img src="assets/booking/mental-health.jpg?v=2" alt="" class="topic-card-image">
+                            <span class="topic-card-title">Mental Health Awareness for Real Life</span>
+                        </button>
+                        <button type="button" class="topic-card" aria-pressed="false">
+                            <img src="assets/booking/cancer-men.jpg?v=2" alt="" class="topic-card-image">
+                            <span class="topic-card-title">Spot the Signs and Reduce Cancer Risk in Men</span>
+                        </button>
+                        <button type="button" class="topic-card" aria-pressed="false">
+                            <img src="assets/booking/back-pain.jpg?v=2" alt="" class="topic-card-image">
+                            <span class="topic-card-title">Back Pain Resilience from a Doctor and Personal Trainer</span>
+                        </button>
                     </div>
-                </li>
-
-                <li class="booking-step">
-                    <div class="booking-step-header">
-                        <span class="booking-step-number" aria-hidden="true">2</span>
-                        <h3 class="booking-step-title">Easily check Dr Sandhu's availability</h3>
-                    </div>
-                </li>
-
-                <li class="booking-step">
-                    <div class="booking-step-header">
-                        <span class="booking-step-number" aria-hidden="true">3</span>
-                        <h3 class="booking-step-title">Once confirmed, all you need to do is create a Teams link! We'll handle the promotional flyers, event descriptions and post-event impact reports.</h3>
-                    </div>
-                </li>
-            </ol>
+                </div>
+                <button type="button" class="topic-carousel-btn topic-carousel-btn--next" aria-label="Next topics">
+                    <span aria-hidden="true">›</span>
+                </button>
+            </div>
         </div>
     </section>
 
@@ -373,6 +366,66 @@
         </div>
     </section>
 
+    <section class="life-easier" aria-label="Making your life easier">
+        <div class="container">
+            <h2 class="life-easier-title">Making your life easier.</h2>
+            <div class="life-easier-pair">
+                <figure class="life-easier-shot life-easier-shot--flyer">
+                    <div class="life-easier-notes">
+                        <div class="life-easier-note life-easier-note--flyer-prep">
+                            <p><span class="text-highlight text-highlight--mint">Pre-event flyers and email descriptions done for you</span></p>
+                            <svg class="life-easier-curl life-easier-curl--to-flyer" viewBox="0 0 64 36" aria-hidden="true">
+                                <path d="M4 10c18 2 34 8 48 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+                                <path d="M40 24l16 8-14 2z" fill="currentColor"/>
+                            </svg>
+                        </div>
+                        <div class="life-easier-note life-easier-note--flyer-join">
+                            <p><span class="text-highlight text-highlight--salmon">Employees join your usual meeting software</span></p>
+                            <svg class="life-easier-curl life-easier-curl--from-join" viewBox="0 0 64 36" aria-hidden="true">
+                                <path d="M4 12c18 1 34 7 48 18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+                                <path d="M40 24l16 8-14 2z" fill="currentColor"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="life-easier-frame">
+                        <img src="assets/life-easier/pre-event-flyer.png" alt="Example pre-event flyer for a heart health talk, ready for your company logo" class="life-easier-image">
+                        <span class="life-easier-vignette" aria-hidden="true"></span>
+                    </div>
+                </figure>
+
+                <figure class="life-easier-shot life-easier-shot--report">
+                    <div class="life-easier-frame">
+                        <img src="assets/life-easier/impact-report.png" alt="Example post-event impact report with before and after knowledge scores" class="life-easier-image">
+                        <span class="life-easier-vignette" aria-hidden="true"></span>
+                    </div>
+                    <div class="life-easier-notes">
+                        <div class="life-easier-note life-easier-note--report-brand">
+                            <p><span class="text-highlight text-highlight--cyan">Your company's branding</span></p>
+                            <svg class="life-easier-curl life-easier-curl--to-brand" viewBox="0 0 64 36" aria-hidden="true">
+                                <path d="M60 10c-18 2-34 8-48 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+                                <path d="M24 24L8 32l14 2z" fill="currentColor"/>
+                            </svg>
+                        </div>
+                        <div class="life-easier-note life-easier-note--report-data">
+                            <p><span class="text-highlight text-highlight--salmon">Unfiltered event data</span></p>
+                            <svg class="life-easier-curl life-easier-curl--to-data" viewBox="0 0 64 36" aria-hidden="true">
+                                <path d="M60 12c-18 1-34 7-48 18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+                                <path d="M24 24L8 32l14 2z" fill="currentColor"/>
+                            </svg>
+                        </div>
+                        <div class="life-easier-note life-easier-note--report-pages">
+                            <p><span class="text-highlight text-highlight--mint">3 page Post Event Impact Report</span></p>
+                            <svg class="life-easier-curl life-easier-curl--to-pages" viewBox="0 0 64 36" aria-hidden="true">
+                                <path d="M60 12c-18 1-34 7-48 18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+                                <path d="M24 24L8 32l14 2z" fill="currentColor"/>
+                            </svg>
+                        </div>
+                    </div>
+                </figure>
+            </div>
+        </div>
+    </section>
+
     <!-- Testimonials Section -->
     <section id="testimonials" class="testimonials">
         <div class="testimonial-blob testimonial-blob-1"></div>
@@ -380,9 +433,32 @@
         <div class="testimonial-blob testimonial-blob-3"></div>
         <div class="container">
             <h2 class="section-title">Real feedback from attendees and organisers</h2>
-            <p class="testimonials-scroll-hint">Scroll inside the box to read more</p>
+            <p class="testimonials-scroll-hint">← Scroll sideways for more feedback →</p>
             <div class="testimonials-scroll" tabindex="0" aria-label="Attendee and organiser feedback">
-                <div class="testimonials-grid">
+                <div class="testimonials-pages" data-testimonials-pages>
+                <div class="testimonials-page">
+                <article class="testimonial-card testimonial-card--organiser">
+                    <blockquote class="testimonial-quote"><p>We've thoroughly enjoyed Dr Kurren's sessions. They have been <mark class="testimonial-highlight">extremely informative, engaging, and insightful</mark>. We particularly appreciate his style of delivery and always come away with <mark class="testimonial-highlight">valuable takeaways</mark>. <mark class="testimonial-highlight">We can't wait for our upcoming session with him later in the year.</mark></p></blockquote>
+                    <footer class="testimonial-author">
+                        <div class="testimonial-avatar" aria-hidden="true">O</div>
+                        <div class="testimonial-author-info">
+                            <p class="author-name">Olivia Hyatt</p>
+                            <p class="author-title">IMI Plc</p>
+                        </div>
+                    </footer>
+                </article>
+
+                <article class="testimonial-card testimonial-card--organiser">
+                    <blockquote class="testimonial-quote"><p>Kurren was <mark class="testimonial-highlight">extremely professional and engaging throughout the session</mark>. Our members really enjoyed the experience, and the talk was both informative and well delivered. <mark class="testimonial-highlight">We would highly recommend his services</mark> to anyone looking for an engaging and professional afternoon! We'd also love to welcome him back in the future as we continue with more onboardings.</p></blockquote>
+                    <footer class="testimonial-author">
+                        <div class="testimonial-avatar" aria-hidden="true">K</div>
+                        <div class="testimonial-author-info">
+                            <p class="author-name">Karan Samrai</p>
+                            <p class="author-title">Cubo</p>
+                        </div>
+                    </footer>
+                </article>
+
                 <article class="testimonial-card testimonial-card--attendee">
                     <blockquote class="testimonial-quote"><p><mark class="testimonial-highlight">One of the best presenters ever.</mark> Doing a talk to a teams wall is hard and <mark class="testimonial-highlight">he smashed it!!</mark> Would love to be able to book him for 1-1 personalised health advice</p></blockquote>
                     <footer class="testimonial-author">
@@ -394,24 +470,26 @@
                     </footer>
                 </article>
 
-                <article class="testimonial-card testimonial-card--organiser">
-                    <blockquote class="testimonial-quote"><p>We've thoroughly enjoyed Dr Kurren's sessions. They have been <mark class="testimonial-highlight">extremely informative, engaging, and insightful</mark>. We particularly appreciate his style of delivery and always come away with <mark class="testimonial-highlight">valuable takeaways</mark>. <mark class="testimonial-highlight">We can't wait for our upcoming session with him later in the year.</mark></p></blockquote>
+                <article class="testimonial-card testimonial-card--attendee">
+                    <blockquote class="testimonial-quote"><p><mark class="testimonial-highlight">You were awesome. Not a dry eye….moved us all</mark> – thank you!</p></blockquote>
                     <footer class="testimonial-author">
-                        <div class="testimonial-avatar" aria-hidden="true">O</div>
+                        <div class="testimonial-avatar testimonial-avatar--attendee" aria-hidden="true">B</div>
                         <div class="testimonial-author-info">
-                            <p class="author-name">Olivia</p>
-                            <p class="author-title">IMI Plc</p>
+                            <p class="author-name">British Society of Lifestyle Medicine Conference Attendee</p>
+                            <p class="author-title">Sep 2026</p>
                         </div>
                     </footer>
                 </article>
+                </div>
 
+                <div class="testimonials-page">
                 <article class="testimonial-card testimonial-card--organiser">
-                    <blockquote class="testimonial-quote"><p>Kurren was <mark class="testimonial-highlight">extremely professional and engaging throughout the session</mark>. Our members really enjoyed the experience, and the talk was both informative and well delivered. <mark class="testimonial-highlight">We would highly recommend his services</mark> to anyone looking for an engaging and professional afternoon! We'd also love to welcome him back in the future as we continue with more onboardings.</p></blockquote>
+                    <blockquote class="testimonial-quote"><p>I'd highly recommend working with Kurren and his spoken word. Kurren was lead performer for TEDxAstonUniversity. He was a <mark class="testimonial-highlight">delight to work with; professional, enthusiastic and diligent</mark>. He's engaged and quick to respond; excellent at tailoring his craft for his target audience whilst keeping his unique style. <mark class="testimonial-highlight">I look forward to working with him again!</mark></p></blockquote>
                     <footer class="testimonial-author">
-                        <div class="testimonial-avatar" aria-hidden="true">K</div>
+                        <div class="testimonial-avatar" aria-hidden="true">N</div>
                         <div class="testimonial-author-info">
-                            <p class="author-name">Karan</p>
-                            <p class="author-title">Cubo</p>
+                            <p class="author-name">Noor Sheikh</p>
+                            <p class="author-title">TEDx Aston</p>
                         </div>
                     </footer>
                 </article>
@@ -423,17 +501,6 @@
                         <div class="testimonial-author-info">
                             <p class="author-name">Arup Attendee</p>
                             <p class="author-title">Sep 2026</p>
-                        </div>
-                    </footer>
-                </article>
-
-                <article class="testimonial-card testimonial-card--organiser">
-                    <blockquote class="testimonial-quote"><p>I'd highly recommend working with Kurren and his spoken word. Kurren was lead performer for TEDxAstonUniversity. He was a <mark class="testimonial-highlight">delight to work with; professional, enthusiastic and diligent</mark>. He's engaged and quick to respond; excellent at tailoring his craft for his target audience whilst keeping his unique style. <mark class="testimonial-highlight">I look forward to working with him again!</mark></p></blockquote>
-                    <footer class="testimonial-author">
-                        <div class="testimonial-avatar" aria-hidden="true">N</div>
-                        <div class="testimonial-author-info">
-                            <p class="author-name">Noor</p>
-                            <p class="author-title">TEDx Aston</p>
                         </div>
                     </footer>
                 </article>
@@ -498,7 +565,7 @@
                     <footer class="testimonial-author">
                         <div class="testimonial-avatar" aria-hidden="true">N</div>
                         <div class="testimonial-author-info">
-                            <p class="author-name">Nikolai</p>
+                            <p class="author-name">Nikolai Foster</p>
                             <p class="author-title">The Curve</p>
                         </div>
                     </footer>
@@ -521,17 +588,6 @@
                         <div class="testimonial-avatar testimonial-avatar--attendee" aria-hidden="true">A</div>
                         <div class="testimonial-author-info">
                             <p class="author-name">Arup Attendee</p>
-                            <p class="author-title">Sep 2026</p>
-                        </div>
-                    </footer>
-                </article>
-
-                <article class="testimonial-card testimonial-card--attendee">
-                    <blockquote class="testimonial-quote"><p><mark class="testimonial-highlight">You were awesome. Not a dry eye….moved us all</mark> – thank you!</p></blockquote>
-                    <footer class="testimonial-author">
-                        <div class="testimonial-avatar testimonial-avatar--attendee" aria-hidden="true">B</div>
-                        <div class="testimonial-author-info">
-                            <p class="author-name">British Society of Lifestyle Medicine Conference Attendee</p>
                             <p class="author-title">Sep 2026</p>
                         </div>
                     </footer>
@@ -966,11 +1022,48 @@
                     </footer>
                 </article>
 
+                <article class="testimonial-card testimonial-card--attendee">
+                    <blockquote class="testimonial-quote"><p>sorry had to rush out as had a train to get but wanted say how <mark class="testimonial-highlight">amazing and powerful your words were</mark></p></blockquote>
+                    <footer class="testimonial-author">
+                        <div class="testimonial-avatar testimonial-avatar--attendee" aria-hidden="true">S</div>
+                        <div class="testimonial-author-info">
+                            <p class="author-name">SAHF 2026 Attendee</p>
+                            <p class="author-title">2026</p>
+                        </div>
+                    </footer>
+                </article>
+
+                <article class="testimonial-card testimonial-card--attendee">
+                    <blockquote class="testimonial-quote"><p><mark class="testimonial-highlight">This was amazing! Absolutely brilliant!</mark></p></blockquote>
+                    <footer class="testimonial-author">
+                        <div class="testimonial-avatar testimonial-avatar--attendee" aria-hidden="true">S</div>
+                        <div class="testimonial-author-info">
+                            <p class="author-name">SAHF 2026 Attendee</p>
+                            <p class="author-title">2026</p>
+                        </div>
+                    </footer>
+                </article>
+
+                <article class="testimonial-card testimonial-card--attendee">
+                    <blockquote class="testimonial-quote"><p>I can not tell you how great this was to watch live, <mark class="testimonial-highlight">such fantastic lyrics and such a great performance</mark> [Dr Kurren Sandhu] So great to meet you in person</p></blockquote>
+                    <footer class="testimonial-author">
+                        <div class="testimonial-avatar testimonial-avatar--attendee" aria-hidden="true">S</div>
+                        <div class="testimonial-author-info">
+                            <p class="author-name">SAHF 2026 Attendee</p>
+                            <p class="author-title">2026</p>
+                        </div>
+                    </footer>
+                </article>
+
+                </div>
+            </div>
+            <div class="testimonials-scroll-progress" aria-hidden="true">
+                <div class="testimonials-scroll-progress-track">
+                    <div class="testimonials-scroll-progress-thumb" data-testimonials-progress></div>
                 </div>
             </div>
             <div class="testimonials-actions">
-                <a href="#contact" class="feedback-btn">Book a Talk</a>
-                <a href="https://docs.google.com/forms/d/e/1FAIpQLSfc5kw-dN8_IWPWV4RkN6_q_ZbtcM1vywY7aCLauzf3Mn6LSw/viewform?usp=dialog" class="feedback-btn" target="_blank" rel="noopener noreferrer">Submit feedback</a>
+                <button type="button" class="feedback-btn" data-open-availability>Check availability</button>
             </div>
         </div>
     </section>
@@ -982,142 +1075,379 @@
                 <details class="faq-item">
                     <summary class="faq-question">What does the session actually involve?</summary>
                     <div class="faq-answer">
-                        <p>A 1 hour interactive and engaging wellbeing session around a physical or mental health topic. Filled with the latest science, stories from my near decade long medical experience and impactful exercises. There may even be a spoken word poetry piece thrown in there, which as you can see from the feedback above, is very well received!</p>
-                        <p>A particular favourite is the Q&amp;A after the session, questions are submitted anonymously during the talk which I then answer after the session. It's nice to have access to a Lifestyle Medicine and Preventative Health GP where you can ask those nagging questions about a topic.</p>
+                        <p>45 min virtual interactive session with slides, quizzes and discussions where appropriate.</p>
+                        <p>15 mins Q&amp;A answering questions submitted anonymously by the audience.</p>
                     </div>
                 </details>
                 <details class="faq-item">
-                    <summary class="faq-question">What resources are included?</summary>
+                    <summary class="faq-question">What makes your sessions different?</summary>
                     <div class="faq-answer">
-                        <p>Pre-event materials including a branded promotional flyer and email template to send out to your team about the event. After the event, you get an Impact Report which demonstrates whether people enjoyed it and whether they improved their knowledge.</p>
-                        <p>You will also receive a PDF 1 page guide summary of the topic that you can add to your workplace wellbeing page. You are permitted to record the session for those that are unable to attend.</p>
+                        <p><strong>The content:</strong> as a practising GP, I'm able to confidently and sensitively tackle topics such as cardiovascular health and cancer prevention. All content undergoes a rigorous evidence process with scientific research backing up content.</p>
+                        <p><strong>The delivery:</strong> information isn't enough. For people to want to stay on the call and come back for further talks, the sessions need to be engaging, interactive and enjoyable. Stories from my decade career as a doctor and my professional speaking background helps with this!</p>
                     </div>
                 </details>
                 <details class="faq-item">
-                    <summary class="faq-question">For an in-person session, what do you require?</summary>
+                    <summary class="faq-question">What about attendees that can't make it live?</summary>
                     <div class="faq-answer">
-                        <p>Just a room and an audience! If needed, I will bring a PAT tested speaker and microphone however if you have a communications team with an in-built set up that's always convenient.</p>
+                        <p>You are free to record the session and post it on your wellbeing page or newsletter. I can also provide a PDF summary 1 pager of the talk for those pushed for time.</p>
                     </div>
                 </details>
                 <details class="faq-item">
-                    <summary class="faq-question">Does The Vital Room have appropriate insurance?</summary>
+                    <summary class="faq-question">Do you do in-person events?</summary>
                     <div class="faq-answer">
-                        <p>Yes, professional indemnity cover, public liability and cyber security insurance are all in place, up to date and available upon request.</p>
+                        <p>Yes, feel free to contact me for my in-person speaking showreel. Prices will vary to account for time and travel.</p>
                     </div>
                 </details>
                 <details class="faq-item">
-                    <summary class="faq-question">How do I book?</summary>
+                    <summary class="faq-question">Does the Vital Room have insurance?</summary>
                     <div class="faq-answer">
-                        <p>It's always nice to have a quick 15 minute chat about your event or what you were hoping for. You can <a href="#contact">book in here</a>. That being said, I know you're busy so feel free to send me an email at <a href="mailto:hello@thevitalroom.com">hello@thevitalroom.com</a> with a rough idea of what you'd like and location. I aim to respond within 6 hours.</p>
+                        <p>Yes. Professional indemnity is available on request.</p>
+                    </div>
+                </details>
+                <details class="faq-item">
+                    <summary class="faq-question">What is your refund policy?</summary>
+                    <div class="faq-answer">
+                        <p>If you don't absolutely love the session, you'll get your money back no questions asked. P.s — invoices can be paid before or after the session.</p>
+                    </div>
+                </details>
+                <details class="faq-item">
+                    <summary class="faq-question">How can I book?</summary>
+                    <div class="faq-answer">
+                        <p>Click <button type="button" class="faq-inline-link" data-open-availability>Check availability</button> to share preferred dates and talks. We will email options that work. No commitment.</p>
                     </div>
                 </details>
             </div>
         </div>
     </section>
 
-    <section class="services speaking-page-content">
-        <div class="container">
-            <div class="services-grid">
-                <div class="service-card">
-                    <h3>Genuinely Entertaining</h3>
-                    <p>Dr Sandhu is a competition-winning spoken word artist. He has performed at TEDx and even No.10 Downing Street. Littered with on-the-ground stories from training as a doctor, he keeps sessions engaging and super interactive. Delivery is everything.</p>
-                </div>
-                <div class="service-card">
-                    <h3>Almost 10 Years as a Medical Doctor</h3>
-                    <p>As a fully qualified GP working in the NHS and private sector, Dr Sandhu has years of experience working with professionals with work-related stress, burnout, and many other mental and physical health conditions. He has further training in lifestyle medicine.</p>
-                </div>
-                <div class="service-card">
-                    <h3>Lived Experience</h3>
-                    <p>From pursuing academic and sporting excellence at one of the world's top universities to long junior doctor night shifts, Dr Sandhu knows pressure. He also knows what it's like to experience burnout, recover from it, and thrive in high-stress environments.</p>
-                </div>
-                <div class="service-card">
-                    <h3>Personalised to Your Workplace</h3>
-                    <p>Each experience is tailored to your organisation's priorities and needs. We strive for feedback and continue to grow and improve from it.</p>
-                </div>
+    <section id="contact" class="closing-cta" aria-label="Book a session">
+        <div class="container closing-cta-inner">
+            <div class="closing-cta-logos" aria-hidden="true">
+                <span class="closing-cta-logo"><img src="assets/logos/curve-logo.png" alt=""></span>
+                <span class="closing-cta-logo"><img src="assets/logos/aptuary-logo.png" alt=""></span>
+                <span class="closing-cta-logo"><img src="assets/logos/cubo-logo.png" alt=""></span>
+                <span class="closing-cta-logo"><img src="assets/logos/imi-logo.png" alt=""></span>
+                <span class="closing-cta-logo"><img src="assets/logos/arup-logo.svg" alt=""></span>
+                <span class="closing-cta-logo"><img src="assets/logos/tedx-mark.png?v=2" alt=""></span>
+                <span class="closing-cta-logo"><img src="assets/logos/bslm-logo.png" alt=""></span>
+                <span class="closing-cta-logo"><img src="assets/logos/bbc-logo.svg" alt=""></span>
+                <span class="closing-cta-logo closing-cta-logo--lse"><img src="assets/logos/lse-mark.png?v=2" alt=""></span>
+                <span class="closing-cta-logo"><img src="assets/logos/east-england-ambulance-logo.png" alt=""></span>
+                <span class="closing-cta-logo"><img src="assets/logos/leaders-in-health-mark.png?v=2" alt=""></span>
+                <span class="closing-cta-logo"><img src="assets/logos/sahf-logo-black.png" alt=""></span>
+                <span class="closing-cta-logo"><img src="assets/logos/art-of-accomp-mark.png" alt=""></span>
+                <span class="closing-cta-logo"><img src="assets/logos/beatfreeks-logo.png" alt=""></span>
+                <span class="closing-cta-logo"><img src="assets/logos/edinburgh-logo.png" alt=""></span>
+                <span class="closing-cta-logo"><img src="assets/logos/leicester-logo.png" alt=""></span>
+                <span class="closing-cta-logo"><img src="assets/logos/southampton-logo.png" alt=""></span>
             </div>
-            <div class="speaking-cta-block">
-                <p>Interested in booking Dr Sandhu for your organisation?</p>
-                <a href="#contact" class="speaking-enquiry-btn">Enquire about workplace wellbeing</a>
-            </div>
+            <h2 class="closing-cta-title">Treat your employees to a session they will love that can potentially save their life.</h2>
+            <p class="closing-cta-sub">Get ready for a busy Teams chat, lots of reactions and positive messages in the office the next day!</p>
+            <button type="button" class="closing-cta-btn" data-open-availability>Check availability</button>
         </div>
     </section>
 
-    <!-- About Section -->
-    <section id="about" class="about-me">
-        <div class="container">
-            <h2 class="section-title about-me-heading">About me</h2>
-            <div class="about-credentials">
-                <div class="about-credentials-col">
-                    <h3 class="about-credentials-title">Credibility</h3>
-                    <ul class="timeline-rail about-credentials-list">
-                        <li>Experience in emerging preventative health companies: Calibre, Neko</li>
-                        <li>Personal Trainer, 10k runner and Hyrox Athlete</li>
-                        <li>Nutrition Coach</li>
-                        <li>University of Oxford trained in CBT for Insomnia</li>
-                        <li>Lifestyle Medicine Diploma</li>
-                        <li>NHS GP with 10 years in the NHS</li>
-                        <li>UCL Medical School and a Neuroscience degree</li>
-                    </ul>
-                </div>
-                <div class="about-credentials-col">
-                    <h3 class="about-credentials-title">Delivery</h3>
-                    <ul class="timeline-rail about-credentials-list">
-                        <li>Competition-winning spoken word artist</li>
-                        <li>Professional poet and speaker</li>
-                        <li>Performed at TEDx Aston University</li>
-                        <li>BBC West Midlands Radio Interviews</li>
-                        <li>Performed at No.10 Downing Street</li>
-                        <li>Skilled in tech-enabled interactive exercises mid-talk</li>
-                        <li>Expert in short, attendee exercises so the talk can be felt as well as heard</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
+    <div id="availability-modal" class="availability-modal" hidden aria-hidden="true">
+        <div class="availability-modal-backdrop" data-close-availability></div>
+        <div class="availability-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="availability-modal-title">
+            <button type="button" class="availability-modal-close" data-close-availability aria-label="Close">&times;</button>
+            <h2 id="availability-modal-title" class="availability-title">When do you want Dr Sandhu to <span class="text-highlight text-highlight--salmon">educate and entertain your team</span>?</h2>
+            <p class="availability-lead">Pick a date, or several preferences that could work. We will email options that work. No commitment.</p>
 
-    <!-- Contact Section -->
-    <section id="contact" class="contact-section">
-        <div class="container">
-            <div class="contact-inner">
-                <h2 class="section-title">Contact</h2>
-                <p class="contact-text">Questions about booking a corporate talk? Get in touch with preferences for dates, in-person or virtual, talk topic and group size.</p>
-                <div class="site-section-hidden">
-                    <p class="contact-text">If you would like to book a consultation, please use the link below.</p>
-                </div>
-                <div class="contact-actions">
-                    <a href="mailto:hello@thevitalroom.com" class="contact-email">hello@thevitalroom.com</a>
-                    <a href="https://notes.thanksdoc.co.uk/book/service/119/9" class="contact-book-btn site-section-hidden" target="_blank" rel="noopener">Book a consultation</a>
-                </div>
-            </div>
-        </div>
-    </section>
+            <form id="availabilityForm" class="availability-form" action="https://formspree.io/f/xnnbkkyd" method="POST" novalidate>
+                <input type="hidden" name="enquiry_type" value="Speaking availability">
+                <input type="hidden" name="_subject" value="Vital Room — availability enquiry">
+                <input type="text" name="_gotcha" value="" class="availability-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
+                <input type="hidden" name="talks" id="availability-talks" value="">
+                <input type="hidden" name="preferred_months" id="availability-months" value="">
+                <input type="hidden" name="preferred_weekdays" id="availability-weekdays" value="">
+                <input type="hidden" name="preferred_dates" id="availability-dates" value="">
 
-    <section class="founders-note" aria-labelledby="founders-note-title">
+                <div class="availability-grid">
+                    <div class="availability-prefs">
+                        <div class="availability-block">
+                            <h3 class="availability-block-title">Which talks interest you?</h3>
+                            <div class="availability-chips" data-chip-group="talks" role="group" aria-label="Talk topics">
+                                <button type="button" class="availability-chip" data-value="Heart Health">Heart Health</button>
+                                <button type="button" class="availability-chip" data-value="Cancer Prevention">Cancer Prevention</button>
+                                <button type="button" class="availability-chip" data-value="Brain Health">Brain Health</button>
+                                <button type="button" class="availability-chip" data-value="Burnout">Burnout</button>
+                                <button type="button" class="availability-chip" data-value="Mental Health">Mental Health</button>
+                                <button type="button" class="availability-chip" data-value="Back and Joint Health">Back and Joint Health</button>
+                                <button type="button" class="availability-chip" data-value="Sleep Health">Sleep Health</button>
+                                <button type="button" class="availability-chip" data-value="Nutrition">Nutrition</button>
+                                <button type="button" class="availability-chip" data-value="Supplements">Supplements</button>
+                                <button type="button" class="availability-chip" data-value="Men's Health">Men's Health</button>
+                                <button type="button" class="availability-chip" data-value="Women's Health">Women's Health</button>
+                            </div>
+                            <a href="#wellbeing-calendar-2027" class="availability-calendar-jump">Jump to 2027 wellbeing calendar below</a>
+                        </div>
+
+                        <div class="availability-block">
+                            <h3 class="availability-block-title">Preferred months</h3>
+                            <div class="availability-chips" id="availability-month-chips" data-chip-group="months" role="group" aria-label="Preferred months"></div>
+                        </div>
+
+                        <div class="availability-block">
+                            <h3 class="availability-block-title">Preferred days</h3>
+                            <div class="availability-chips" data-chip-group="weekdays" role="group" aria-label="Preferred weekdays">
+                                <button type="button" class="availability-chip" data-value="Mon">Mon</button>
+                                <button type="button" class="availability-chip" data-value="Tue">Tue</button>
+                                <button type="button" class="availability-chip" data-value="Wed">Wed</button>
+                                <button type="button" class="availability-chip" data-value="Thu">Thu</button>
+                                <button type="button" class="availability-chip" data-value="Fri">Fri</button>
+                            </div>
+                        </div>
+
+                        <div class="availability-block">
+                            <h3 class="availability-block-title">Specific dates <span class="availability-optional">(optional)</span></h3>
+                            <div class="availability-date-row">
+                                <input type="date" id="availability-date-input" class="availability-date-input" aria-label="Add a specific date">
+                                <button type="button" class="availability-date-add" id="availability-date-add">Add date</button>
+                            </div>
+                            <div class="availability-date-list" id="availability-date-list" aria-live="polite"></div>
+                        </div>
+
+                        <div class="availability-block">
+                            <h3 class="availability-block-title">Preferred time window</h3>
+                            <div class="availability-time-row">
+                                <div class="availability-time-col">
+                                    <span class="availability-field-label">From</span>
+                                    <select name="time_from" id="availability-time-from" aria-label="From time">
+                                        <option value="09:00">09:00</option>
+                                        <option value="09:30">09:30</option>
+                                        <option value="10:00" selected>10:00</option>
+                                        <option value="10:30">10:30</option>
+                                        <option value="11:00">11:00</option>
+                                        <option value="11:30">11:30</option>
+                                        <option value="12:00">12:00</option>
+                                        <option value="12:30">12:30</option>
+                                        <option value="13:00">13:00</option>
+                                        <option value="13:30">13:30</option>
+                                        <option value="14:00">14:00</option>
+                                        <option value="14:30">14:30</option>
+                                        <option value="15:00">15:00</option>
+                                        <option value="15:30">15:30</option>
+                                        <option value="16:00">16:00</option>
+                                        <option value="16:30">16:30</option>
+                                        <option value="17:00">17:00</option>
+                                    </select>
+                                </div>
+                                <span class="availability-time-and" aria-hidden="true">and</span>
+                                <div class="availability-time-col">
+                                    <span class="availability-field-label">To</span>
+                                    <select name="time_to" id="availability-time-to" aria-label="To time">
+                                        <option value="09:30">09:30</option>
+                                        <option value="10:00">10:00</option>
+                                        <option value="10:30">10:30</option>
+                                        <option value="11:00" selected>11:00</option>
+                                        <option value="11:30">11:30</option>
+                                        <option value="12:00">12:00</option>
+                                        <option value="12:30">12:30</option>
+                                        <option value="13:00">13:00</option>
+                                        <option value="13:30">13:30</option>
+                                        <option value="14:00">14:00</option>
+                                        <option value="14:30">14:30</option>
+                                        <option value="15:00">15:00</option>
+                                        <option value="15:30">15:30</option>
+                                        <option value="16:00">16:00</option>
+                                        <option value="16:30">16:30</option>
+                                        <option value="17:00">17:00</option>
+                                        <option value="17:30">17:30</option>
+                                        <option value="18:00">18:00</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <label class="availability-field availability-field--full">
+                                <span>Timezone</span>
+                                <select name="timezone" id="availability-timezone">
+                                    <option value="Europe/London" selected>London (GMT/BST)</option>
+                                    <option value="Europe/Dublin">Dublin (GMT/IST)</option>
+                                    <option value="Europe/Amsterdam">Amsterdam (CET/CEST)</option>
+                                    <option value="Europe/Berlin">Berlin (CET/CEST)</option>
+                                    <option value="America/New_York">New York (ET)</option>
+                                    <option value="America/Los_Angeles">Los Angeles (PT)</option>
+                                    <option value="Asia/Singapore">Singapore (SGT)</option>
+                                    <option value="Australia/Sydney">Sydney (AET)</option>
+                                </select>
+                            </label>
+                        </div>
+
+                        <div class="availability-summary" id="availability-summary">
+                            <p class="availability-summary-text">Nothing picked yet.</p>
+                            <button type="button" class="availability-clear" id="availability-clear" hidden>Clear all</button>
+                        </div>
+                    </div>
+
+                    <div class="availability-contact">
+                        <label class="availability-field">
+                            <span>Work email *</span>
+                            <input type="email" name="email" required autocomplete="email" placeholder="you@company.com">
+                        </label>
+                        <label class="availability-field">
+                            <span>Name *</span>
+                            <input type="text" name="name" required autocomplete="name" placeholder="Your name">
+                        </label>
+                        <label class="availability-field">
+                            <span>Company *</span>
+                            <input type="text" name="company" required autocomplete="organization" placeholder="Company name">
+                        </label>
+                        <label class="availability-field">
+                            <span>Anything we should know?</span>
+                            <textarea name="notes" rows="4" placeholder="Audience size, theme priorities, deadline…"></textarea>
+                        </label>
+                        <label class="availability-consent">
+                            <input type="checkbox" name="consent" required>
+                            <span>I consent to The Vital Room processing my details to respond to this enquiry, in line with the <a href="privacy-policy.html" target="_blank" rel="noopener">Privacy Policy</a> and <a href="terms-and-conditions.html" target="_blank" rel="noopener">Terms</a>.</span>
+                        </label>
+                        <button type="submit" class="availability-submit" id="availability-submit">Check availability →</button>
+                        <p class="availability-footnote">We will email options that work. No commitment.</p>
+                        <p class="availability-status" id="availability-status" role="status" aria-live="polite" hidden></p>
+                    </div>
+                </div>
+
+                <aside id="wellbeing-calendar-2027" class="wellbeing-calendar" aria-label="2027 wellbeing calendar">
+                    <h3 class="wellbeing-calendar-title">2027 wellbeing calendar</h3>
+                    <p class="wellbeing-calendar-note"><span class="wellbeing-star" aria-hidden="true">★</span> marks Dr Sandhu's expert topics (any topic can be delivered at any time of year)</p>
+
+                    <div class="wellbeing-calendar-month">
+                        <h4>January</h4>
+                        <ul>
+                            <li>Dry January / Veganuary: all month</li>
+                            <li>Blue Monday: Mon 18 Jan</li>
+                            <li>Cervical Cancer Prevention Week: ~18–24 Jan (expected)</li>
+                        </ul>
+                    </div>
+
+                    <div class="wellbeing-calendar-month">
+                        <h4>February</h4>
+                        <ul>
+                            <li><span class="wellbeing-star" aria-hidden="true">★</span> Heart Month (BHF, UK; also American Heart Month): all month</li>
+                            <li><span class="wellbeing-star" aria-hidden="true">★</span> World Cancer Day: Thu 4 Feb</li>
+                            <li>Time to Talk Day: Thu 4 Feb (expected)</li>
+                        </ul>
+                    </div>
+
+                    <div class="wellbeing-calendar-month">
+                        <h4>March</h4>
+                        <ul>
+                            <li><span class="wellbeing-star" aria-hidden="true">★</span> Prostate Cancer Awareness Month (UK), Ovarian Cancer Awareness Month, Endometriosis Awareness Month: all month</li>
+                            <li><span class="wellbeing-star" aria-hidden="true">★</span> World Obesity Day: Thu 4 Mar</li>
+                            <li><span class="wellbeing-star" aria-hidden="true">★</span> International Women's Day: Mon 8 Mar</li>
+                            <li>No Smoking Day: Wed 10 Mar</li>
+                            <li>World Kidney Day: Thu 11 Mar</li>
+                            <li>Brain Awareness Week: ~15–21 Mar (expected)</li>
+                            <li><span class="wellbeing-star" aria-hidden="true">★</span> World Sleep Day: Fri 19 Mar</li>
+                            <li>International Day of Happiness: Sat 20 Mar</li>
+                        </ul>
+                    </div>
+
+                    <div class="wellbeing-calendar-month">
+                        <h4>April</h4>
+                        <ul>
+                            <li><span class="wellbeing-star" aria-hidden="true">★</span> Stress Awareness Month: all month</li>
+                            <li><span class="wellbeing-star" aria-hidden="true">★</span> Bowel Cancer and Testicular Cancer Awareness Months (UK): all month</li>
+                            <li>World Health Day: Wed 7 Apr</li>
+                            <li>World Parkinson's Day: Sun 11 Apr</li>
+                        </ul>
+                    </div>
+
+                    <div class="wellbeing-calendar-month">
+                        <h4>May</h4>
+                        <ul>
+                            <li>National Walking Month (UK), Skin Cancer Awareness Month (US): all month</li>
+                            <li><span class="wellbeing-star" aria-hidden="true">★</span> Mental Health Awareness Week: ~10–16 May (expected)</li>
+                            <li><span class="wellbeing-star" aria-hidden="true">★</span> World Hypertension Day: Mon 17 May</li>
+                            <li>World No Tobacco Day: Mon 31 May</li>
+                        </ul>
+                    </div>
+
+                    <div class="wellbeing-calendar-month">
+                        <h4>June</h4>
+                        <ul>
+                            <li>Men's Health Month: all month</li>
+                            <li>Global Wellness Day: Sat 12 Jun</li>
+                            <li><span class="wellbeing-star" aria-hidden="true">★</span> Men's Health Week: 14–20 Jun</li>
+                        </ul>
+                    </div>
+
+                    <div class="wellbeing-calendar-month">
+                        <h4>July–August</h4>
+                        <ul>
+                            <li><span class="wellbeing-star" aria-hidden="true">★</span> International Self-Care Day: Sat 24 Jul</li>
+                        </ul>
+                    </div>
+
+                    <div class="wellbeing-calendar-month">
+                        <h4>September</h4>
+                        <ul>
+                            <li><span class="wellbeing-star" aria-hidden="true">★</span> World Alzheimer's Month (World Alzheimer's Day is Tue 21 Sep): all month</li>
+                            <li><span class="wellbeing-star" aria-hidden="true">★</span> Prostate Cancer Awareness Month (US), Healthy Aging Month (US): all month</li>
+                            <li><span class="wellbeing-star" aria-hidden="true">★</span> World Suicide Prevention Day: Fri 10 Sep</li>
+                            <li><span class="wellbeing-star" aria-hidden="true">★</span> World Heart Day: Wed 29 Sep</li>
+                        </ul>
+                    </div>
+
+                    <div class="wellbeing-calendar-month">
+                        <h4>October</h4>
+                        <ul>
+                            <li>Menopause Awareness Month: all month</li>
+                            <li><span class="wellbeing-star" aria-hidden="true">★</span> Breast Cancer Awareness Month: all month</li>
+                            <li>Stoptober, ADHD Awareness Month: all month</li>
+                            <li><span class="wellbeing-star" aria-hidden="true">★</span> Cholesterol Awareness Month (HEART UK): all month</li>
+                            <li><span class="wellbeing-star" aria-hidden="true">★</span> World Mental Health Day: Sun 10 Oct (companies will mark it the week before or after)</li>
+                            <li><span class="wellbeing-star" aria-hidden="true">★</span> World Arthritis Day: Tue 12 Oct</li>
+                            <li>World Menopause Day: Mon 18 Oct</li>
+                            <li>World Osteoporosis Day: Wed 20 Oct</li>
+                            <li><span class="wellbeing-star" aria-hidden="true">★</span> World Stroke Day: Fri 29 Oct</li>
+                        </ul>
+                    </div>
+
+                    <div class="wellbeing-calendar-month">
+                        <h4>November</h4>
+                        <ul>
+                            <li><span class="wellbeing-star" aria-hidden="true">★</span> Movember, Lung Cancer Awareness Month: all month</li>
+                            <li><span class="wellbeing-star" aria-hidden="true">★</span> International Stress Awareness Day: Wed 3 Nov</li>
+                            <li>World Diabetes Day: Sun 14 Nov</li>
+                            <li><span class="wellbeing-star" aria-hidden="true">★</span> International Men's Day: Fri 19 Nov</li>
+                        </ul>
+                    </div>
+                </aside>
+            </form>
+        </div>
+    </div>
+
+    <section class="founders-note" aria-label="Founder's note">
         <div class="container">
-            <h2 id="founders-note-title" class="section-title founders-note-heading">Founder's note</h2>
             <div class="founders-note-inner">
-                <div class="timeline-rail founders-note-timeline">
-                    <div class="timeline-node">
+                <div class="founders-note-timeline">
+                    <div class="founders-note-block">
                         <p>Whilst we know that the health of our employees is important, it's not always easy to choose the right talks. In a recent poll of 1000 employees, <strong>52%</strong> felt that workplace wellbeing initiatives were just a 'tick-box exercise'.</p>
                     </div>
-                    <div class="timeline-node">
+                    <div class="founders-note-block">
                         <p>Often generic wellbeing talks can be informative but in the age of AI, they lack:</p>
                         <ol class="founders-note-list">
                             <li>The credibility or in-the-trenches experience of treating and preventing ill health</li>
                             <li>That delivery and WOW factor that keeps attendees watching and blowing up the Teams chat</li>
                         </ol>
                     </div>
-                    <div class="timeline-node">
-                        <p>I take as much care in carefully crafting how I'm going to deliver a talk than I do with ensuring the information within it is robust and up to date. Attendee knowledge shows objective improvement after a session.</p>
+                    <div class="founders-note-block">
+                        <p>I take as much care in carefully crafting how I'm going to deliver a talk than I do with ensuring the information within it is robust and up to date.</p>
                     </div>
-                    <div class="timeline-node">
-                        <p>Multiple FTSE 100 companies have booked multiple sessions. I'd love for you to try one too.</p>
+                    <div class="founders-note-block">
+                        <p>Attendee knowledge goes up after a session and people have a great time too!</p>
+                    </div>
+                    <div class="founders-note-block">
+                        <p>Multiple global companies have booked multiple sessions. I'd love for you to try one too!</p>
                     </div>
                 </div>
                 <p class="founders-note-citation"><em>See Vitality Britain's Healthiest Workplace Insights and 'Half of employees say health and wellbeing is just a 'tick-box exercise' 2026 Vitality</em></p>
                 <div class="founders-note-signoff">
-                    <img src="assets/FlatPhotosKurren.jpg" alt="Dr Kurren Sandhu" class="founders-note-avatar" width="72" height="72">
+                    <div class="founders-note-avatar-wrap">
+                        <img src="assets/founders-note-avatar.jpg?v=3" alt="Dr Kurren Sandhu" class="founders-note-avatar" width="144" height="144">
+                    </div>
                     <div class="founders-note-signoff-text">
+                        <img src="assets/founders-note-signature.png?v=4" alt="" class="founders-note-signature" aria-hidden="true" width="168" height="102">
                         <p class="founders-note-name">Dr Kurren Sandhu</p>
                         <p class="founders-note-role">Preventative Health GP and Founder of the Vital Room</p>
                     </div>
@@ -1140,31 +1470,15 @@
                         </a>
                     </div>
                     <nav class="footer-nav" aria-label="Footer">
-                        <a href="https://thanksdoc.co.uk/faqs/" class="footer-link" target="_blank" rel="noopener">Disclaimers and FAQs</a>
+                        <a href="privacy-policy.html" class="footer-link">Privacy Policy</a>
                         <span class="footer-divider" aria-hidden="true">|</span>
-                        <a href="https://thanksdoc.co.uk/privacy-policy/" class="footer-link" target="_blank" rel="noopener">Privacy Policy</a>
-                        <span class="footer-divider" aria-hidden="true">|</span>
-                        <a href="https://thanksdoc.co.uk/terms-and-conditions/" class="footer-link" target="_blank" rel="noopener">Terms & Conditions</a>
+                        <a href="terms-and-conditions.html" class="footer-link">Terms & Conditions</a>
                     </nav>
-                </div>
-                <div class="footer-meta">
-                    <p class="via-text">Regulated activities provided by <a href="https://thanksdoc.co.uk/" target="_blank" rel="noopener" class="thanksdoc-link">ThanksDoc</a>.</p>
-                    <p class="footer-complaints">For complaints: <a href="mailto:complaints@thanksdoc.co.uk" class="footer-complaints-link">complaints@thanksdoc.co.uk</a></p>
                 </div>
             </div>
         </div>
     </footer>
 
-    <!-- Calendly Modal -->
-    <div id="calendly-modal" class="calendly-modal">
-        <div class="calendly-modal-content">
-            <span class="calendly-close" onclick="closeCalendlyModal()">&times;</span>
-            <div class="calendly-inline-widget" data-url="https://calendly.com/hello-thevitalroom/connection-call" style="min-width:320px;height:700px;"></div>
-        </div>
-    </div>
-
-    <!-- Calendly Script -->
-    <script type="text/javascript" src="https://assets.calendly.com/assets/external/widget.js" async></script>
-    <script src="script.js"></script>
+    <script src="script.js?v=20261201al"></script>
 </body>
 </html>

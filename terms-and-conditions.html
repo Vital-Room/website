@@ -3,227 +3,167 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Terms and Conditions - The Vital Room</title>
+    <title>Terms and Conditions — The Vital Room</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <style>
+        :root {
+            --bg: #f7f3ec;
+            --text: #2d2d2d;
+            --muted: #6b6b6b;
+            --coral: #e07a5f;
+            --mint: #6ec4be;
+            --white: #ffffff;
+        }
+        * { box-sizing: border-box; }
         body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-            line-height: 1.6;
-            color: #333;
-            max-width: 800px;
+            font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            line-height: 1.65;
+            color: var(--text);
+            max-width: 820px;
             margin: 0 auto;
-            padding: 2rem;
-            background: #f8f9fa;
-        }
-        .header {
-            text-align: center;
-            margin-bottom: 3rem;
-            padding-bottom: 2rem;
-            border-bottom: 2px solid #00d4aa;
-        }
-        h1 {
-            color: #00d4aa;
-            font-size: 2.5rem;
-            margin-bottom: 0.5rem;
-        }
-        .subtitle {
-            color: #666;
-            font-size: 1.1rem;
-        }
-        h2 {
-            color: #333;
-            font-size: 1.5rem;
-            margin-top: 2rem;
-            margin-bottom: 1rem;
-            border-left: 4px solid #00d4aa;
-            padding-left: 1rem;
-        }
-        h3 {
-            color: #555;
-            font-size: 1.2rem;
-            margin-top: 1.5rem;
-            margin-bottom: 0.5rem;
-        }
-        p {
-            margin-bottom: 1rem;
-            text-align: justify;
-        }
-        ul {
-            margin-bottom: 1rem;
-            padding-left: 2rem;
-        }
-        li {
-            margin-bottom: 0.5rem;
-        }
-        .contact-info {
-            background: #f0f8f5;
-            padding: 1.5rem;
-            border-radius: 8px;
-            margin: 2rem 0;
-            border-left: 4px solid #00d4aa;
-        }
-        .last-updated {
-            font-style: italic;
-            color: #666;
-            text-align: center;
-            margin-top: 3rem;
-            padding-top: 2rem;
-            border-top: 1px solid #ddd;
+            padding: 2rem 1.25rem 4rem;
+            background: var(--bg);
         }
         .back-link {
             display: inline-block;
-            margin-bottom: 2rem;
-            color: #00d4aa;
+            margin-bottom: 1.75rem;
+            color: var(--coral);
             text-decoration: none;
-            font-weight: 500;
+            font-weight: 600;
         }
-        .back-link:hover {
-            text-decoration: underline;
+        .back-link:hover { text-decoration: underline; }
+        .header {
+            margin-bottom: 2.5rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 2px solid var(--mint);
         }
+        h1 {
+            font-size: clamp(1.8rem, 4vw, 2.4rem);
+            margin: 0 0 0.5rem;
+            letter-spacing: -0.02em;
+        }
+        .subtitle { color: var(--muted); margin: 0; }
+        h2 {
+            font-size: 1.25rem;
+            margin: 2.1rem 0 0.75rem;
+            padding-left: 0.85rem;
+            border-left: 4px solid var(--mint);
+        }
+        p, li { margin: 0 0 0.75rem; }
+        ul { padding-left: 1.25rem; margin: 0 0 1rem; }
+        .contact-info {
+            background: var(--white);
+            padding: 1.25rem 1.35rem;
+            border-radius: 12px;
+            margin: 1.5rem 0;
+            border-left: 4px solid var(--coral);
+        }
+        .contact-info p { margin-bottom: 0.45rem; }
+        .contact-info p:last-child { margin-bottom: 0; }
+        .last-updated {
+            margin-top: 3rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid rgba(45, 45, 45, 0.12);
+            color: var(--muted);
+            font-style: italic;
+            text-align: center;
+        }
+        a { color: var(--coral); }
     </style>
 </head>
 <body>
     <a href="index.html" class="back-link">← Back to The Vital Room</a>
-    
+
     <div class="header">
         <h1>Terms and Conditions</h1>
-        <p class="subtitle">The Vital Room Ltd - Private Lifestyle Medicine Services</p>
+        <p class="subtitle">The Vital Room Ltd · Last updated: 1 December 2026</p>
     </div>
+
+    <p>These terms apply when an organisation ("you", "the client") books Dr Kurren Sandhu ("the speaker") through The Vital Room Ltd ("we", "us") for a talk, workshop or performance, in person or online. Booking a talk means you accept these terms.</p>
+
+    <h2>1. Booking</h2>
+    <p>1.1 A booking is confirmed when we agree the date, format and fee with you in writing, by email.</p>
+    <p>1.2 No deposit is needed to secure a date.</p>
+    <p>1.3 You will tell us in good time about the audience, venue or platform, timings and anything else we need to deliver the session well.</p>
+
+    <h2>2. Fees and payment</h2>
+    <p>2.1 The fee is the amount we agree in writing. It covers preparing and delivering the session.</p>
+    <p>2.2 We invoice after the event. Payment is due within 30 days of the invoice date.</p>
+    <p>2.3 We may charge interest and compensation on late payments under the Late Payment of Commercial Debts (Interest) Act 1998.</p>
+
+    <h2>3. Travel and accommodation</h2>
+    <p>3.1 For in-person events, you pay for reasonable travel and, where the timings need it, accommodation. We will agree these with you before booking anything.</p>
+    <p>3.2 There are no travel costs for virtual events.</p>
+
+    <h2>4. If you need to cancel or move the date</h2>
+    <p>4.1 You may cancel or reschedule at any time with no cancellation fee. Please give as much notice as you can.</p>
+    <p>4.2 If you have already paid anything for a cancelled booking, we will refund it in full within 30 days.</p>
+
+    <h2>5. If we need to cancel</h2>
+    <p>5.1 Because the speaker is a practising doctor, illness or a clinical emergency may occasionally mean we cannot deliver a session on the agreed date.</p>
+    <p>5.2 If that happens, we will tell you as soon as possible and offer you the choice of a new date or a full refund of anything you have paid.</p>
+    <p>5.3 We are not liable for any other costs that result from a cancellation, such as venue hire or travel booked by you.</p>
+
+    <h2>6. Your responsibilities</h2>
+    <p>6.1 For in-person events, you will provide a suitable room, a screen or projector, a microphone where needed, and any access arrangements your attendees need.</p>
+    <p>6.2 For virtual events, you will send us a working joining link. Where possible, please send calendar invites with the guest list hidden, so we do not receive attendees' contact details.</p>
+    <p>6.3 You will tell attendees in advance if photos or video may be taken at an in-person event (see section 8).</p>
+
+    <h2>7. Recordings and intellectual property</h2>
+    <p>7.1 We own the copyright and other intellectual property in the talk, including its content, slides, materials and performance.</p>
+    <p>7.2 You may record the session and share the recording and slides within your organisation, for internal use only.</p>
+    <p>7.3 You may not publish the recording outside your organisation, edit it, sell it or use it for marketing without our written agreement.</p>
+    <p>7.4 Please send us a copy of any recording you make on request.</p>
+
+    <h2>8. Photos and video at in-person events</h2>
+    <p>8.1 We may take photos and short videos at in-person events and use them to promote our speaking work. We do not record virtual events.</p>
+    <p>8.2 We will agree this with you beforehand. If you or an attendee asks us not to use an image in which they can be identified, we will not use it, or will remove it.</p>
+    <p>8.3 We will not use your organisation's name or logo in our marketing without your agreement.</p>
+
+    <h2>9. Confidentiality and personal data</h2>
+    <p>9.1 We keep confidential any information about your organisation and your attendees that we learn while preparing or delivering a session, including names, email addresses and anything shared in discussion or Q&amp;A.</p>
+    <p>9.2 We use attendee information only to deliver the session and handle it as set out in our <a href="privacy-policy.html">Privacy Policy</a>.</p>
+
+    <h2>10. Health information disclaimer</h2>
+    <p>10.1 Our talks give general health education. They are not individual medical advice and do not create a doctor–patient relationship with any attendee.</p>
+    <p>10.2 Attendees should speak to their own GP or another qualified professional about their own health.</p>
+
+    <h2>11. Liability</h2>
+    <p>11.1 Our total liability to you under any booking is limited to the fee paid for that booking.</p>
+    <p>11.2 We are not liable for any indirect or consequential loss, or loss of profit.</p>
+    <p>11.3 Nothing in these terms limits liability for death or personal injury caused by negligence, for fraud, or for anything else that cannot be limited by law.</p>
+
+    <h2>12. Events outside our control</h2>
+    <p>Neither of us is responsible for failing to perform these terms because of events beyond reasonable control, such as severe weather, travel disruption, strikes or platform outages. We will work with you to agree a new date.</p>
+
+    <h2>13. Referral scheme</h2>
+    <p>13.1 Anyone can refer a company to us by sending an introduction email to the person who books wellbeing events there, with <a href="mailto:hello@thevitalroom.com">hello@thevitalroom.com</a> copied in.</p>
+    <p>13.2 The company must be new to us: not an existing client and not already in discussion with us about a booking.</p>
+    <p>13.3 The referred company receives 25% off the fee for its first talk with us.</p>
+    <p>13.4 Once the referred company has delivered its first talk and paid our invoice in full, we will:</p>
+    <ul>
+        <li>send the referrer a £100 Amazon gift card by email</li>
+        <li>donate £50 to a UK-registered charity of the referrer's choice</li>
+    </ul>
+    <p>13.5 If you pass our details to someone else and they make the introduction that leads to a paid booking, you and they will each receive a £100 Amazon gift card.</p>
+    <p>13.6 One referral reward is paid per referred company. Rewards have no cash alternative.</p>
+    <p>13.7 Some employers have rules about receiving gifts from suppliers. Referrers are responsible for checking that they may accept a reward, and we are happy for the referred company to know about it.</p>
+    <p>13.8 We may change or end the referral scheme at any time. Any introduction made before a change will be rewarded under the terms in force when it was made.</p>
+
+    <h2>14. General</h2>
+    <p>14.1 These terms, together with anything we agree in writing for a specific booking, form the whole agreement between us. If they conflict, the specific written agreement wins.</p>
+    <p>14.2 These terms are governed by the law of England and Wales, and the courts of England and Wales have jurisdiction.</p>
+    <p>14.3 The Vital Room Ltd, company number 16707259, registered office: Belgravia Virtual Office, Suite 2a, 6th Floor, Cobalt Square, 83–85 Hagley Road, Birmingham, B16 8QG. Contact: <a href="mailto:hello@thevitalroom.com">hello@thevitalroom.com</a>.</p>
 
     <div class="contact-info">
-        <h3>Company Information</h3>
-        <p><strong>The Vital Room Ltd</strong><br>
-        Suite 2A, 6th Floor, Cobalt Square<br>
-        83-85 Hagley Road, Birmingham B16 8QG, United Kingdom</p>
-        <p><strong>Director:</strong> Kurrendeep Sandhu</p>
+        <p><strong>The Vital Room Ltd</strong></p>
+        <p>Company number 16707259</p>
+        <p>Belgravia Virtual Office, Suite 2a, 6th Floor, Cobalt Square, 83–85 Hagley Road, Birmingham, B16 8QG</p>
+        <p><a href="mailto:hello@thevitalroom.com">hello@thevitalroom.com</a></p>
     </div>
 
-    <h2>1. Introduction</h2>
-    <p>These Terms and Conditions ("Terms") govern the provision of private lifestyle medicine services by The Vital Room Ltd ("we", "us", "our", or "the Company"). By engaging our services, you ("Client", "you", or "your") agree to be bound by these Terms.</p>
-
-    <h2>2. Services Provided</h2>
-    <p>We provide private lifestyle medicine services including but not limited to:</p>
-    <ul>
-        <li>Health assessments and consultations</li>
-        <li>Lifestyle medicine interventions</li>
-        <li>Health optimisation strategies</li>
-        <li>Biomarker testing and analysis</li>
-    </ul>
-    <p>All services are provided by qualified medical professionals and are designed to complement, not replace, your relationship with your primary healthcare provider.</p>
-    <p><strong>Relationship with ThanksDoc:</strong> The Vital Room Ltd provides services under the regulatory umbrella of ThanksDoc, which holds the CQC registration. This arrangement ensures that all consultations meet CQC standards for safety and quality.</p>
-
-    <h2>3. CQC Registration and Regulation</h2>
-    <p>Our services are provided under the Care Quality Commission (CQC) registration held by ThanksDoc. This means:</p>
-    <ul>
-        <li>All medical consultations are conducted by CQC-registered practitioners</li>
-        <li>Our services meet the standards required by the CQC</li>
-        <li>We operate under ThanksDoc's CQC registration for regulatory compliance</li>
-        <li>Quality and safety standards are maintained according to CQC requirements</li>
-    </ul>
-
-    <h2>4. Medical Disclaimer</h2>
-    <p>Our services are designed for prevention, optimisation, and lifestyle support. They do not provide urgent or emergency medical care. Clients should maintain a relationship with their NHS GP (or other primary care provider) for ongoing and urgent medical needs.</p>
-    <p><strong>Important:</strong> If you are experiencing a medical emergency, contact emergency services immediately by calling 999 or attending your nearest Accident & Emergency department.</p>
-    <p>We cannot guarantee specific health outcomes. Results depend on many factors, including adherence to recommendations. You accept responsibility for following, or not following, any agreed plans.</p>
-
-    <h2>4.1. Emergency Service Disclaimer</h2>
-    <p><strong>We are NOT an emergency service</strong></p>
-    <p>ThanksDoc does NOT treat medical emergencies. If you are experiencing any of the following, please call 999 or visit your nearest A&E department immediately:</p>
-    <ul>
-        <li>Chest pain or difficulty breathing</li>
-        <li>Severe bleeding or head injury</li>
-        <li>Sudden loss of consciousness</li>
-        <li>Stroke symptoms (e.g., face drooping, slurred speech)</li>
-        <li>Severe allergic reactions (anaphylaxis)</li>
-        <li>Seizures or fits</li>
-        <li>Suspected broken bones with deformity</li>
-        <li>Sudden vision loss</li>
-    </ul>
-    <p>If you're unsure whether your condition requires urgent care, please contact NHS 111 for further guidance.</p>
-
-    <h2>5. Client Responsibilities</h2>
-    <p>As a client, you agree to:</p>
-    <ul>
-        <li>Provide accurate and complete medical history and current health information</li>
-        <li>Disclose all medications, supplements, and treatments you are currently receiving</li>
-        <li>Inform us of any changes in your health status</li>
-        <li>Follow recommended protocols and lifestyle modifications</li>
-        <li>Attend scheduled appointments or provide adequate notice for cancellations</li>
-        <li>Maintain ongoing communication with your primary healthcare provider</li>
-    </ul>
-
-    <h2>5.1. Service Limitations</h2>
-    <p>While ThanksDoc GPs can help with a wide range of medical issues, there are certain services and conditions we do not treat or manage through our platform:</p>
-    <ul>
-        <li>Prescriptions for controlled drugs (including strong painkillers, sleep aids, and some anxiety/depression medications)</li>
-        <li>Consultations for patients located outside the UK</li>
-        <li>Repeat prescriptions for ongoing treatments (unless signed up for a membership package which will include regular monitoring)</li>
-        <li>Emergency conditions including:
-            <ul>
-                <li>Severe chest pain or suspected heart attack</li>
-                <li>Seizures or neurological deficits</li>
-                <li>Sudden or heavy bleeding</li>
-                <li>Suspected stroke (e.g. facial droop, slurred speech)</li>
-                <li>Sudden severe pain</li>
-                <li>Breathing difficulties or persistent breathlessness</li>
-                <li>Fever with confusion/disorientation</li>
-                <li>Severe mental health crises (e.g. psychosis, suicidal thoughts)</li>
-                <li>Pregnancy-related complications</li>
-                <li>Major trauma or head injuries</li>
-                <li>Patients undergoing chemotherapy with suspected infection</li>
-            </ul>
-        </li>
-        <li>Dental problems or oral health concerns</li>
-        <li>NHS referrals or prescriptions</li>
-        <li>Translation services — Please book a double appointment if a translator is needed. We can try to provide this free of charge however in some instances fees may apply</li>
-    </ul>
-
-    <h2>6. Payment Terms</h2>
-    <p>Payment for services is due in advance unless otherwise agreed in writing. We accept payment by bank transfer, credit/debit card, or other agreed methods.</p>
-    <p>All prices are quoted in British Pounds (GBP) and are inclusive of VAT where applicable. Prices may be subject to change with 30 days' written notice.</p>
-
-    <h2>7. Cancellation and Refund Policy</h2>
-    <p>Appointments may be cancelled or rescheduled with at least 24 hours' notice. Cancellations made with less than 24 hours' notice may be subject to a 50% cancellation fee.</p>
-    <p>Refunds for services not yet provided will be processed within 14 business days, minus any applicable cancellation fees.</p>
-    <p><strong>No-shows:</strong> Clients who do not attend an appointment without notice will be charged the full service fee.</p>
-
-    <h2>8. Confidentiality and Data Protection</h2>
-    <p>We are committed to protecting your privacy and maintaining the confidentiality of your medical information. All personal and medical data is processed in accordance with:</p>
-    <ul>
-        <li>UK General Data Protection Regulation (UK GDPR)</li>
-        <li>Data Protection Act 2018</li>
-        <li>Medical confidentiality standards</li>
-        <li>Professional medical ethics</li>
-    </ul>
-    <p>Your information will only be shared with your explicit consent or as required by law.</p>
-
-    <h2>9. Limitation of Liability</h2>
-    <p>To the fullest extent permitted by law, The Vital Room Ltd's liability for any claims arising from our services is limited to the amount paid for the specific service in question.</p>
-    <p>We shall not be liable for indirect, consequential, or punitive damages arising from the use of our services, including outcomes that result from non-adherence to recommendations.</p>
-
-    <h2>10. Professional Indemnity</h2>
-    <p>All medical practitioners providing services through The Vital Room Ltd maintain appropriate professional indemnity insurance as required by their professional bodies and the CQC.</p>
-
-    <h2>11. Complaints Procedure</h2>
-    <p>If you have any concerns about our services, please contact complaints@thanksdoc.co.uk. We will investigate all complaints thoroughly and respond within 14 working days.</p>
-    <p>If you are not satisfied with our response, you may contact the CQC or the relevant professional body.</p>
-
-    <h2>12. Force Majeure</h2>
-    <p>We shall not be liable for any failure to perform our obligations due to circumstances beyond our reasonable control, including natural disasters, government actions, or other force majeure events.</p>
-
-    <h2>13. Governing Law</h2>
-    <p>These Terms are governed by English law and any disputes will be subject to the exclusive jurisdiction of the English courts.</p>
-    <p><strong>Optional Mediation Step:</strong> We encourage clients to attempt resolution via good-faith discussion or mediation before pursuing legal action.</p>
-
-    <h2>14. Changes to Terms</h2>
-    <p>We reserve the right to modify these Terms at any time. Changes will be effective immediately upon posting on our website. Continued use of our services constitutes acceptance of the modified Terms.</p>
-
-    <h2>15. Contact Information</h2>
-    <p>For any questions regarding these Terms and Conditions, please contact us at:</p>
-    <p><strong>Email:</strong> hello@thevitalroom.com<br>
-    <strong>Address:</strong> Suite 2A, 6th Floor, Cobalt Square, 83-85 Hagley Road, Birmingham B16 8QG</p>
-
-    <div class="last-updated">
-        <p>Last updated: September 2025</p>
-    </div>
+    <p class="last-updated">Last updated: 1 December 2026</p>
 </body>
 </html>

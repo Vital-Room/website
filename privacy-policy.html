@@ -3,252 +3,259 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy - The Vital Room</title>
+    <title>Privacy Policy — The Vital Room</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <style>
+        :root {
+            --bg: #f7f3ec;
+            --text: #2d2d2d;
+            --muted: #6b6b6b;
+            --coral: #e07a5f;
+            --mint: #6ec4be;
+            --white: #ffffff;
+        }
+        * { box-sizing: border-box; }
         body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-            line-height: 1.6;
-            color: #333;
-            max-width: 800px;
+            font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            line-height: 1.65;
+            color: var(--text);
+            max-width: 820px;
             margin: 0 auto;
-            padding: 2rem;
-            background: #f8f9fa;
-        }
-        .header {
-            text-align: center;
-            margin-bottom: 3rem;
-            padding-bottom: 2rem;
-            border-bottom: 2px solid #00d4aa;
-        }
-        h1 {
-            color: #00d4aa;
-            font-size: 2.5rem;
-            margin-bottom: 0.5rem;
-        }
-        .subtitle {
-            color: #666;
-            font-size: 1.1rem;
-        }
-        h2 {
-            color: #333;
-            font-size: 1.5rem;
-            margin-top: 2rem;
-            margin-bottom: 1rem;
-            border-left: 4px solid #00d4aa;
-            padding-left: 1rem;
-        }
-        h3 {
-            color: #555;
-            font-size: 1.2rem;
-            margin-top: 1.5rem;
-            margin-bottom: 0.5rem;
-        }
-        p {
-            margin-bottom: 1rem;
-            text-align: justify;
-        }
-        ul {
-            margin-bottom: 1rem;
-            padding-left: 2rem;
-        }
-        li {
-            margin-bottom: 0.5rem;
-        }
-        .contact-info {
-            background: #f0f8f5;
-            padding: 1.5rem;
-            border-radius: 8px;
-            margin: 2rem 0;
-            border-left: 4px solid #00d4aa;
-        }
-        .last-updated {
-            font-style: italic;
-            color: #666;
-            text-align: center;
-            margin-top: 3rem;
-            padding-top: 2rem;
-            border-top: 1px solid #ddd;
+            padding: 2rem 1.25rem 4rem;
+            background: var(--bg);
         }
         .back-link {
             display: inline-block;
-            margin-bottom: 2rem;
-            color: #00d4aa;
+            margin-bottom: 1.75rem;
+            color: var(--coral);
             text-decoration: none;
-            font-weight: 500;
+            font-weight: 600;
         }
-        .back-link:hover {
-            text-decoration: underline;
+        .back-link:hover { text-decoration: underline; }
+        .header {
+            margin-bottom: 2.5rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 2px solid var(--mint);
+        }
+        h1 {
+            font-size: clamp(1.8rem, 4vw, 2.4rem);
+            margin: 0 0 0.5rem;
+            letter-spacing: -0.02em;
+        }
+        .subtitle { color: var(--muted); margin: 0; }
+        h2 {
+            font-size: 1.35rem;
+            margin: 2.25rem 0 0.85rem;
+            padding-left: 0.85rem;
+            border-left: 4px solid var(--mint);
+        }
+        h3 {
+            font-size: 1.05rem;
+            margin: 1.5rem 0 0.6rem;
+        }
+        p, li { margin: 0 0 0.85rem; }
+        ul { padding-left: 1.25rem; margin: 0 0 1rem; }
+        .contact-info {
+            background: var(--white);
+            padding: 1.25rem 1.35rem;
+            border-radius: 12px;
+            margin: 1.25rem 0;
+            border-left: 4px solid var(--coral);
+        }
+        .contact-info p { margin-bottom: 0.45rem; }
+        .contact-info p:last-child { margin-bottom: 0; }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1rem 0 1.5rem;
+            background: var(--white);
+            border-radius: 12px;
+            overflow: hidden;
+            font-size: 0.95rem;
+        }
+        th, td {
+            text-align: left;
+            padding: 0.85rem 0.9rem;
+            border-bottom: 1px solid rgba(45, 45, 45, 0.08);
+            vertical-align: top;
+        }
+        th {
+            background: rgba(110, 196, 190, 0.18);
+            font-weight: 700;
+        }
+        tr:last-child td { border-bottom: none; }
+        .last-updated {
+            margin-top: 3rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid rgba(45, 45, 45, 0.12);
+            color: var(--muted);
+            font-style: italic;
+            text-align: center;
+        }
+        a { color: var(--coral); }
+        @media (max-width: 700px) {
+            table, thead, tbody, th, td, tr { display: block; }
+            thead { display: none; }
+            tr {
+                padding: 0.85rem 0;
+                border-bottom: 1px solid rgba(45, 45, 45, 0.1);
+            }
+            td {
+                border: none;
+                padding: 0.25rem 0.9rem;
+            }
+            td::before {
+                content: attr(data-label);
+                display: block;
+                font-weight: 700;
+                margin-bottom: 0.15rem;
+                color: var(--muted);
+                font-size: 0.8rem;
+                text-transform: uppercase;
+                letter-spacing: 0.04em;
+            }
         }
     </style>
 </head>
 <body>
     <a href="index.html" class="back-link">← Back to The Vital Room</a>
-    
+
     <div class="header">
         <h1>Privacy Policy</h1>
-        <p class="subtitle">The Vital Room Ltd - Data Protection and Privacy</p>
+        <p class="subtitle">The Vital Room Ltd · Last updated: 1 December 2026</p>
     </div>
 
+    <p>This policy explains how The Vital Room Ltd collects and uses personal information when you visit our website, enquire about a talk, book Dr Kurren Sandhu to speak, take part in our referral scheme or attend one of our events.</p>
 
-    <h2>1. GDPR & Data Protection Policy (ThanksDoc)</h2>
-    <p>The Vital Room Ltd operates under the GDPR and data protection framework of ThanksDoc, a CQC-registered provider. All services and data handling are overseen by ThanksDoc to ensure compliance with UK data protection laws. Below is a summary of that framework, followed by details of how we handle your data.</p>
-
-    <h3>Purpose</h3>
-    <p>To ensure compliance with GDPR and data protection laws, protecting the confidentiality, integrity, and security of patient and staff data.</p>
-
-    <h3>Key Principles</h3>
-    <ul>
-        <li><strong>Lawful, Fair, and Transparent Processing:</strong> Data must be processed lawfully, fairly, and transparently.</li>
-        <li><strong>Data Minimisation:</strong> Data collected must be relevant, accurate, and kept up to date.</li>
-        <li><strong>Data Security:</strong> Personal data must be securely stored and only shared when lawful.</li>
-        <li><strong>Individual Rights:</strong> Individuals have rights over their data, including access and correction.</li>
-        <li><strong>Breach Reporting:</strong> Data breaches must be reported and investigated promptly.</li>
-    </ul>
-
-    <h3>Reporting Procedure</h3>
-    <ul>
-        <li><strong>Immediate Reporting:</strong> All suspected data breaches must be reported immediately to the Data Controller (Registered Manager, Dr Linda Odogwu).</li>
-        <li><strong>Email Notification:</strong> Email details of incidents to dataprotection@thanksdoc.co.uk within 24 hours.</li>
-        <li><strong>Acknowledgement and Investigation:</strong> Incidents will be acknowledged immediately and investigated.</li>
-        <li><strong>ICO Notification:</strong> Serious breaches must be reported to the Information Commissioner's Office (ICO) within 72 hours.</li>
-        <li><strong>Individual Notification:</strong> Affected individuals must be informed where required under law.</li>
-        <li><strong>Record Keeping:</strong> Records must be kept of all breaches, investigations, and corrective actions.</li>
-        <li><strong>Subject Access Requests:</strong> Must be handled within statutory timeframes (usually 1 month).</li>
-    </ul>
-
-    <h3>When to Escalate</h3>
-    <ul>
-        <li>Any suspected or actual data breach.</li>
-        <li>Loss or theft of patient or staff data.</li>
-        <li>Unauthorised disclosure of confidential information.</li>
-        <li>Serious breaches requiring ICO notification.</li>
-    </ul>
-
-    <h3>Responsibilities</h3>
-    <ul>
-        <li><strong>Registered Manager/Data Controller:</strong> Ensure GDPR compliance, oversee data protection, investigate breaches.</li>
-        <li><strong>All Staff:</strong> Handle personal data lawfully, keep records accurate, and report breaches immediately.</li>
-        <li><strong>Organisation:</strong> Provide training, ensure security systems, and review compliance regularly.</li>
-    </ul>
-
-    <h3>Reference</h3>
-    <p>This summary is provided for guidance only. The full CQC-compliant policy is maintained by ThanksDoc and reviewed annually.</p>
-
-    <h2>2. Introduction</h2>
-    <p>This Privacy Policy explains how The Vital Room Ltd ("we", "us", "our", or "the Company") collects, uses, and protects your personal information when you use our services or visit our website. We are committed to protecting your privacy and ensuring the security of your personal data in accordance with UK data protection laws.</p>
-
-    <h2>3. Information We Collect</h2>
-    <h3>3.1 Personal Information</h3>
-    <p>We may collect the following types of personal information:</p>
-    <ul>
-        <li>Name, date of birth, and contact details (email, phone, address)</li>
-        <li>Medical history, health conditions, and symptoms</li>
-        <li>Lifestyle information (diet, exercise, sleep patterns)</li>
-        <li>Biomarker test results and health assessments</li>
-        <li>Payment and billing information</li>
-        <li>Communication preferences and correspondence</li>
-    </ul>
-
-    <h3>3.2 Website Usage Information</h3>
-    <p>When you visit our website, we may collect:</p>
-    <ul>
-        <li>IP address and browser information</li>
-        <li>Pages visited and time spent on our site</li>
-        <li>Referral source and search terms used</li>
-        <li>Device information and operating system</li>
-    </ul>
-
-    <h2>4. How We Use Your Information</h2>
-    <p>We use your personal information for the following purposes:</p>
-    <ul>
-        <li>Providing lifestyle medicine services and health consultations</li>
-        <li>Creating personalised health and wellness plans</li>
-        <li>Processing payments and managing your account</li>
-        <li>Communicating with you about appointments and services</li>
-        <li>Improving our services and website functionality</li>
-        <li>Complying with legal and regulatory requirements</li>
-        <li>Marketing (with your explicit consent)</li>
-    </ul>
-
-    <h2>5. Legal Basis for Processing</h2>
-    <p>We process your personal data under the following legal bases:</p>
-    <ul>
-        <li><strong>Consent:</strong> When you have given clear consent for specific processing activities</li>
-        <li><strong>Contract:</strong> To perform our contractual obligations to you</li>
-        <li><strong>Legal Obligation:</strong> To comply with legal requirements (e.g., medical record keeping)</li>
-        <li><strong>Legitimate Interests:</strong> For our legitimate business interests, balanced against your rights</li>
-    </ul>
-
-    <h2>6. Data Sharing and International Transfers</h2>
-    <p>We may share your personal information with third-party service providers who assist us in providing our services.</p>
-    <p>We may also share your information with:</p>
-    <ul>
-        <li>Healthcare providers, with your consent, to coordinate your care</li>
-        <li>Legal authorities, when required by law or to protect rights and safety</li>
-    </ul>
-    <p>Some service providers may store or process personal data outside the United Kingdom. In such cases, we ensure appropriate safeguards are in place in accordance with UK data protection law.</p>
-    <p>We do not sell your personal information to third parties for marketing purposes.</p>
-
-    <h2>7. Data Security</h2>
-    <p>We implement appropriate technical and organisational measures to protect your personal data:</p>
-    <ul>
-        <li>Encryption of sensitive data in transit and at rest</li>
-        <li>Secure servers and databases with restricted access</li>
-        <li>Regular security assessments and updates</li>
-        <li>Staff training on data protection and confidentiality</li>
-        <li>Secure disposal of data when no longer needed</li>
-    </ul>
-
-    <h2>8. Data Retention</h2>
-    <p>We retain your personal data for as long as necessary to:</p>
-    <ul>
-        <li>Provide our services to you</li>
-        <li>Comply with legal and regulatory requirements</li>
-        <li>Resolve disputes and enforce our agreements</li>
-    </ul>
-    <p>Medical records are typically retained for 8 years after the last consultation, as required by medical regulations.</p>
-
-    <h2>9. Your Rights</h2>
-    <p>Under UK GDPR, you have the following rights regarding your personal data:</p>
-    <ul>
-        <li><strong>Access:</strong> Request copies of your personal data</li>
-        <li><strong>Rectification:</strong> Correct inaccurate or incomplete data</li>
-        <li><strong>Erasure:</strong> Request deletion of your data (subject to legal requirements)</li>
-        <li><strong>Restriction:</strong> Limit how we process your data</li>
-        <li><strong>Portability:</strong> Receive your data in a structured, machine-readable format</li>
-        <li><strong>Objection:</strong> Object to processing based on legitimate interests</li>
-        <li><strong>Withdraw Consent:</strong> Withdraw consent for consent-based processing</li>
-    </ul>
-    <p>To exercise these rights, please contact us at hello@thevitalroom.com.</p>
-
-    <h2>10. International Data Transfers</h2>
-    <p>Where personal data is transferred outside the UK, we ensure that appropriate safeguards are in place, in accordance with UK data protection law.</p>
-
-    <h2>11. Children's Privacy</h2>
-    <p>Our services are not directed to children under 16. We do not knowingly collect personal information from children under 16 without parental consent. If we become aware of such collection, we will delete the information.</p>
-
-    <h2>12. Changes to This Policy</h2>
-    <p>We may update this Privacy Policy from time to time. We will notify you of any significant changes by email or through our website. We encourage you to review this policy periodically.</p>
-
-    <h2>13. Complaints</h2>
-    <p>If you have concerns about how we handle your personal data, you can:</p>
-    <ul>
-        <li>Contact us directly at hello@thevitalroom.com</li>
-        <li>Lodge a complaint with the Information Commissioner's Office (ICO)</li>
-    </ul>
-    <p><strong>ICO Contact:</strong><br>
-    Information Commissioner's Office<br>
-    Wycliffe House, Water Lane, Wilmslow, Cheshire SK9 5AF<br>
-    Website: ico.org.uk | Phone: 0303 123 1113</p>
-
-    <h2>14. Contact Information</h2>
-    <p>For any questions about this Privacy Policy or our data practices, please contact us:</p>
-    <p><strong>Email:</strong> hello@thevitalroom.com<br>
-    <strong>Address:</strong> Suite 2A, 6th Floor, Cobalt Square, 83-85 Hagley Road, Birmingham B16 8QG<br>
-    <strong>Phone:</strong> Available upon request</p>
-
-    <div class="last-updated">
-        <p>Last updated: September 2025</p>
+    <h2>Who we are</h2>
+    <p>The Vital Room Ltd ("we", "us") is the data controller for the personal information described here.</p>
+    <div class="contact-info">
+        <p><strong>Company number:</strong> 16707259 (registered in England and Wales)</p>
+        <p><strong>Registered office:</strong> Belgravia Virtual Office, Suite 2a, 6th Floor, Cobalt Square, 83–85 Hagley Road, Birmingham, B16 8QG</p>
+        <p><strong>ICO registration:</strong> ZC070128</p>
+        <p><strong>Contact:</strong> <a href="mailto:hello@thevitalroom.com">hello@thevitalroom.com</a></p>
     </div>
+
+    <h2>What we collect and why</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>What</th>
+                <th>Examples</th>
+                <th>Why we use it</th>
+                <th>Lawful basis</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td data-label="What">Enquiry details</td>
+                <td data-label="Examples">Name, email, company, job title, event date, your message</td>
+                <td data-label="Why">To reply to you and discuss a booking</td>
+                <td data-label="Lawful basis">Legitimate interests; steps before a contract</td>
+            </tr>
+            <tr>
+                <td data-label="What">Client and booking details</td>
+                <td data-label="Examples">Contact names, billing address, purchase order numbers, correspondence</td>
+                <td data-label="Why">To deliver the talk, invoice and keep accounts</td>
+                <td data-label="Lawful basis">Contract; legal obligation</td>
+            </tr>
+            <tr>
+                <td data-label="What">Attendee details we receive incidentally</td>
+                <td data-label="Examples">Names and email addresses in meeting invites, attendee lists, chat or Q&amp;A</td>
+                <td data-label="Why">Only to join and deliver the session</td>
+                <td data-label="Lawful basis">Legitimate interests</td>
+            </tr>
+            <tr>
+                <td data-label="What">Photos and video at in-person events</td>
+                <td data-label="Examples">Images of the speaker, the room and the audience</td>
+                <td data-label="Why">To promote our speaking work on our website and social media</td>
+                <td data-label="Lawful basis">Legitimate interests</td>
+            </tr>
+            <tr>
+                <td data-label="What">Referral scheme details</td>
+                <td data-label="Examples">Your name, contact details, the company you introduced, your chosen charity</td>
+                <td data-label="Why">To track referrals, send your gift card and make the donation</td>
+                <td data-label="Lawful basis">Contract (the scheme terms)</td>
+            </tr>
+            <tr>
+                <td data-label="What">Website data</td>
+                <td data-label="Examples">Basic technical data such as IP address and browser type</td>
+                <td data-label="Why">To run and secure the website</td>
+                <td data-label="Lawful basis">Legitimate interests</td>
+            </tr>
+        </tbody>
+    </table>
+    <p>We do not record or photograph virtual events.</p>
+
+    <h2>Attendee information and confidentiality</h2>
+    <p>When we deliver a talk, we may see attendees' names, email addresses or comments, for example in a calendar invite or a virtual meeting. We treat this as confidential. We use it only to deliver the session, never add attendees to any mailing list, and delete any copies we hold within 30 days of the event.</p>
+    <p>We ask clients to send calendar invites with the guest list hidden where possible.</p>
+
+    <h2>Health information</h2>
+    <p>Our talks give general health education, not individual medical advice. If an attendee shares personal health information during a talk or Q&amp;A, we do not record it or keep it.</p>
+
+    <h2>Photos and video</h2>
+    <p>At in-person events we may take photos and short videos. We agree this with the client beforehand and ask them to let attendees know. Anyone who does not want to appear can tell us on the day or email us afterwards, and we will not use, or will remove, images in which they can be identified.</p>
+
+    <h2>Who we share information with</h2>
+    <p>We do not sell personal information. We share it only with:</p>
+    <ul>
+        <li>Formspree, which processes our website enquiry form</li>
+        <li>our website host, email provider and accounting software, to run the business</li>
+        <li>Amazon, when we send a referral gift card to your email address</li>
+        <li>professional advisers such as our accountant, and authorities where the law requires it</li>
+    </ul>
+    <p>Some of these providers are based outside the UK, including in the United States. Where information is transferred abroad, we rely on safeguards approved under UK data protection law, such as UK adequacy regulations or the International Data Transfer Addendum.</p>
+
+    <h2>How long we keep it</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Information</th>
+                <th>Kept for</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td data-label="Information">Enquiries that do not lead to a booking</td>
+                <td data-label="Kept for">2 years from our last contact</td>
+            </tr>
+            <tr>
+                <td data-label="Information">Client, booking and referral records</td>
+                <td data-label="Kept for">6 years after the end of the financial year, for tax and accounting</td>
+            </tr>
+            <tr>
+                <td data-label="Information">Attendee details received incidentally</td>
+                <td data-label="Kept for">Up to 30 days after the event</td>
+            </tr>
+            <tr>
+                <td data-label="Information">Event photos and video</td>
+                <td data-label="Kept for">Up to 5 years, or until you ask us to remove them</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h2>Marketing</h2>
+    <p>We will not send you marketing emails unless you have asked to receive them or you are an existing client and we are writing about similar services. Every marketing email includes a way to opt out.</p>
+
+    <h2>Cookies</h2>
+    <p>Our website uses only the cookies needed for it to work. If we add analytics or advertising cookies, we will update this policy and ask for your consent first.</p>
+
+    <h2>Your rights</h2>
+    <p>Under UK data protection law you can ask us to:</p>
+    <ul>
+        <li>give you a copy of the information we hold about you</li>
+        <li>correct or delete it</li>
+        <li>restrict or object to how we use it</li>
+        <li>transfer it to another organisation</li>
+    </ul>
+    <p>Email <a href="mailto:hello@thevitalroom.com">hello@thevitalroom.com</a>. We will reply within one month. If you are unhappy with how we have handled your information, you can complain to the Information Commissioner's Office at <a href="https://ico.org.uk" target="_blank" rel="noopener">ico.org.uk</a> or on 0303 123 1113.</p>
+
+    <h2>Changes to this policy</h2>
+    <p>We may update this policy from time to time. The date at the top shows when it last changed.</p>
+
+    <p class="last-updated">Last updated: 1 December 2026</p>
 </body>
 </html>

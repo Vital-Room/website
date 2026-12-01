@@ -39,7 +39,7 @@ This is a **single-page static site** with three core files:
 ### External Dependencies
 
 - **Calendly** (`assets.calendly.com`) — booking popup widget; URL is `https://calendly.com/hello-thevitalroom/connection-call`
-- **Google Fonts** — Inter + Playfair Display
+- **Google Fonts** — Inter (body + titles) + Montserrat (hero only)
 - **Formspree** — contact form submission (see `FORMSPREE_SETUP.md`; a `#contactForm` element is referenced in `script.js` but not currently present in `index.html`)
 
 ### Additional Pages
@@ -56,7 +56,7 @@ This is a **single-page static site** with three core files:
 | Text primary | `#f5f5f5` |
 | Text secondary | `#a0a0a0` |
 | Accent gradient | `#00d4aa` → `#00a8cc` |
-| Fonts | Inter (body), Playfair Display (headings) |
+| Fonts | Inter (body + titles), Montserrat (hero) |
 
 ### Key CSS Patterns
 
