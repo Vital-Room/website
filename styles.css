@@ -1269,14 +1269,19 @@ body {
 }
 
 .feedback-btn {
-    display: inline-block;
+    display: inline-flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
     font-size: 0.95rem;
     font-weight: 600;
     color: white;
     background: var(--coral);
-    padding: 0.65rem 1.5rem;
+    padding: 0.6rem 1.4rem;
     border-radius: 999px;
     text-decoration: none;
+    line-height: 1.15;
     transition: all 0.3s ease;
 }
 
@@ -1751,6 +1756,7 @@ body {
 .closing-cta-inner {
     max-width: 880px;
     margin: 0 auto;
+    overflow: visible;
 }
 
 .closing-cta-logos {
@@ -1788,13 +1794,25 @@ body {
     object-fit: contain;
 }
 
+.closing-cta-logo--lse {
+    padding: 0;
+    background: #e5192d;
+    border-color: rgba(229, 25, 45, 0.18);
+    overflow: hidden;
+}
+
 .closing-cta-logo--lse img {
-    filter: invert(1);
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    max-height: none;
+    object-fit: cover;
+    transform: scale(1.08);
 }
 
 .closing-cta-title {
     margin: 0 auto 1.15rem;
-    max-width: 22ch;
+    max-width: 28ch;
     font-family: var(--title-font);
     font-size: var(--title-size);
     font-weight: var(--title-weight);
@@ -1815,8 +1833,10 @@ body {
 
 .closing-cta-btn {
     display: inline-flex;
+    flex-direction: row;
     align-items: center;
     justify-content: center;
+    gap: 0.55rem;
     border: none;
     cursor: pointer;
     background: var(--coral);
@@ -1824,8 +1844,9 @@ body {
     font-family: 'Inter', sans-serif;
     font-size: 1.05rem;
     font-weight: 600;
-    padding: 0.95rem 1.85rem;
+    padding: 0.8rem 1.7rem;
     border-radius: 12px;
+    line-height: 1.15;
     transition: background 0.25s ease, transform 0.25s ease;
 }
 
@@ -1940,6 +1961,21 @@ button.closing-cta-btn {
     font: inherit;
     border: none;
     cursor: pointer;
+}
+
+.cta-label {
+    display: block;
+    white-space: nowrap;
+    font-weight: 700;
+}
+
+.cta-sublabel {
+    display: block;
+    white-space: nowrap;
+    font-size: 1em;
+    font-weight: 500;
+    line-height: 1.15;
+    opacity: 0.95;
 }
 
 .faq-inline-link {
@@ -3882,13 +3918,18 @@ button.closing-cta-btn {
 }
 
 .speaking-enquiry-btn {
-    display: inline-block;
+    display: inline-flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 0.55rem;
     background: var(--coral);
     color: white;
-    padding: 0.875rem 1.75rem;
+    padding: 0.75rem 1.6rem;
     border-radius: 50px;
     font-weight: 600;
     text-decoration: none;
+    line-height: 1.15;
     transition: all 0.3s ease;
 }
 
